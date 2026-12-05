@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#173e37">
+<title>Vietnam Adventure Passport</title>
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" href="./icon-192.png">
+<link rel="stylesheet" href="./style.css">
+<script type="module" src="./app.js"></script>
+</head>
+<body>
+<header><div><p class="eyebrow">VIETNAM</p><h1>Adventure<br>Passport</h1></div><img src="./icon-192.png" width="88" height="88" alt=""></header>
+<main>
+<section class="panel" aria-labelledby="profile-title">
+<h2 id="profile-title">Your passport</h2>
+<label for="profile">Traveller</label>
+<select id="profile"></select>
+<form id="traveller"><label for="name">New traveller</label><div class="row"><input id="name" maxlength="60" required placeholder="First name or nickname"><button>Add</button></div></form>
+<p id="offline">Preparing offline access…</p>
+<p id="progress"></p>
+</section>
+<nav aria-label="Passport sections"><a href="#booklet">Booklet</a><a href="#journal">Journal</a><a href="#backup">Backup</a></nav>
+<section class="panel" id="booklet"><h2>Booklet</h2><div id="pages"></div></section>
+<section class="panel" id="journal"><h2>Travel journal</h2><label for="entry">What would you like to remember?</label><textarea id="entry" rows="6" maxlength="50000"></textarea><button id="save">Save journal</button></section>
+<section class="panel" id="backup"><h2>Backup and restore</h2><p>Save a copy of all travellers’ progress, ratings and journals. Keep the file somewhere private.</p><button id="export">Download backup</button><label for="import">Restore a backup</label><input id="import" type="file" accept=".json,application/json"></section>
+<p id="status" role="status" aria-live="polite"></p>
+</main>
+</body>
+</html>

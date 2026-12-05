@@ -1,0 +1,31 @@
+:root{font:100%/1.5 system-ui,sans-serif;color:#173e37;background:#f4ecda;scroll-padding-top:1rem}
+*{box-sizing:border-box}
+body{margin:0}
+header{background:#173e37;color:#fff5d9;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:2rem max(1rem,calc((100% - 40rem)/2));border-bottom:.4rem solid #bd4b35}
+header img{border:1px solid #dfb36c;border-radius:50%;flex:none}
+h1,h2,h3{font-family:Georgia,serif;line-height:1.1;margin:0 0 .75rem}
+h1{font-size:clamp(2.7rem,9vw,4.5rem);margin:0}
+.eyebrow{font-size:.85rem;letter-spacing:.25em;color:#ffd38b;margin:0 0 .5rem}
+main{max-width:42rem;margin:auto;padding:1rem}
+.panel{background:#fffaf0;border:1px solid #d7c8aa;border-radius:1rem;padding:1rem;margin-bottom:1rem}
+label{display:block;font-weight:650;margin-top:.7rem}
+input,select,textarea,button{font:inherit;min-height:44px;max-width:100%;border:1px solid #8a8975;border-radius:.45rem;padding:.45rem .65rem}
+select,input,textarea{background:#fff;color:#173e37}
+textarea,select{width:100%}
+button{background:#173e37;color:white;cursor:pointer}
+button:disabled{opacity:.55;cursor:default}
+.row,nav{display:flex;gap:.5rem;flex-wrap:wrap}
+.row input{flex:1;min-width:0}
+nav{margin-bottom:1rem}
+nav a{display:inline-flex;align-items:center;min-height:44px;padding:.3rem .85rem;border-radius:2rem;background:#e9d6af;color:#173e37;font-weight:700}
+article{border-top:1px solid #d7c8aa;padding-top:1rem;margin-top:1rem}
+article label:has(input[type=checkbox]){display:flex;align-items:center;gap:.55rem}
+blockquote{border-inline-start:.25rem solid #bd4b35;padding-inline-start:.75rem;margin:1rem 0}
+blockquote footer{margin-top:.4rem}
+#status:not(:empty){position:sticky;bottom:.5rem;background:#173e37;color:white;padding:.6rem 1rem;border-radius:.5rem}
+:focus-visible{outline:3px solid #b3432e;outline-offset:2px}
+
+#pages details{border-top:1px solid #d7c8aa}
+#pages summary{cursor:pointer;min-height:44px;padding:.65rem .15rem;font-weight:700}
+#pages article{margin-inline:.35rem}
+#pages textarea{display:block;margin-top:.3rem}
