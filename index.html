@@ -2,30 +2,77 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#173e37">
-<title>Vietnam Adventure Passport</title>
+<title>Mum's 50th Adventure</title>
 <link rel="manifest" href="./manifest.webmanifest">
 <link rel="apple-touch-icon" href="./icon-192.png">
 <link rel="stylesheet" href="./style.css">
 <script type="module" src="./app.js"></script>
 </head>
 <body>
-<header><div><p class="eyebrow">VIETNAM</p><h1>Adventure<br>Passport</h1></div><img src="./icon-192.png" width="88" height="88" alt=""></header>
+<header id="cover"><div><p class="eyebrow">VIETNAM</p><h1>Mum's 50th Adventure</h1></div><img src="./icon-192.png" width="88" height="88" alt=""></header>
 <main>
-<section class="panel" aria-labelledby="profile-title">
-<h2 id="profile-title">Your passport</h2>
-<label for="profile">Traveller</label>
-<select id="profile"></select>
-<form id="traveller"><label for="name">New traveller</label><div class="row"><input id="name" maxlength="60" required placeholder="First name or nickname"><button>Add</button></div></form>
-<p id="offline">Preparing offline access…</p>
-<p id="progress"></p>
+<section id="home-screen">
+  <section class="panel" aria-labelledby="profile-title">
+    <h2 id="profile-title">Your passport</h2>
+    <label for="profile">Traveller</label>
+    <select id="profile"></select>
+    <p id="offline">Preparing offline access…</p>
+    <p id="progress"></p>
+    <a class="action" id="continue" href="#explore">Explore destinations</a>
+    <details class="settings">
+      <summary>Travellers and backup</summary>
+      <form id="traveller"><label for="name">New traveller</label><div class="row"><input id="name" maxlength="60" required placeholder="First name or nickname"><button>Add</button></div></form>
+      <p>Back up all travellers’ progress, ratings and journals.</p>
+      <button id="export">Download backup</button>
+      <label for="import">Restore a backup</label>
+      <input id="import" type="file" accept=".json,application/json">
+    </details>
+  </section>
+  <a class="quiet-link" href="#intro">Read the passport introduction</a>
+  <details class="panel settings"><summary>Explore photo credits</summary>
+    <p>Photos cropped and resized for the passport. Some activities use a photo of the surrounding destination or a related subject.</p>
+    <ul id="photo-credits"></ul>
+  </details>
 </section>
-<nav aria-label="Passport sections"><a href="#booklet">Booklet</a><a href="#journal">Journal</a><a href="#backup">Backup</a></nav>
-<section class="panel" id="booklet"><h2>Booklet</h2><div id="pages"></div></section>
-<section class="panel" id="journal"><h2>Travel journal</h2><label for="entry">What would you like to remember?</label><textarea id="entry" rows="6" maxlength="50000"></textarea><button id="save">Save journal</button></section>
-<section class="panel" id="backup"><h2>Backup and restore</h2><p>Save a copy of all travellers’ progress, ratings and journals. Keep the file somewhere private.</p><button id="export">Download backup</button><label for="import">Restore a backup</label><input id="import" type="file" accept=".json,application/json"></section>
+<section id="directory" hidden>
+  <h1 id="directory-title" tabindex="-1"></h1>
+  <div id="cards" class="cards"></div>
+</section>
+<section id="detail" hidden>
+  <a class="quiet-link back" id="back" href="#explore">← Explore</a>
+  <h1 id="detail-title" tabindex="-1"></h1>
+  <div id="pages"></div>
+</section>
+<section id="journal-screen" hidden>
+  <h1 id="journal-title" tabindex="-1">Journal</h1>
+  <section class="panel diary" aria-labelledby="diary-heading">
+    <h2 id="diary-heading" aria-live="polite"><time id="diary-date"></time></h2>
+    <div class="diary-controls">
+      <button type="button" id="diary-prev" aria-label="Previous day">←</button>
+      <div class="diary-calendar">
+        <label for="diary-picker">Go to date</label>
+        <input id="diary-picker" type="date" min="0001-01-01" max="9999-12-31">
+      </div>
+      <button type="button" id="diary-next" aria-label="Next day">→</button>
+    </div>
+    <p id="diary-no-traveller" hidden><a href="#home">Add a traveller</a> to start writing.</p>
+    <label for="entry">What would you like to remember?</label>
+    <textarea id="entry" rows="9" maxlength="50000"></textarea>
+    <button type="button" id="save">Save this day</button>
+    <details id="diary-days" hidden><summary>Days with entries</summary><ul id="diary-day-list"></ul></details>
+    <details id="diary-previous-notes" hidden><summary>Earlier undated notes</summary><p id="diary-old-text"></p></details>
+  </section>
+  <div id="journal-cards" class="cards"></div>
+</section>
 <p id="status" role="status" aria-live="polite"></p>
 </main>
+<nav class="tabs" aria-label="Passport navigation">
+  <a href="#home"><span aria-hidden="true">⌂</span>Home</a>
+  <a href="#explore"><span aria-hidden="true">◇</span>Explore</a>
+  <a href="#challenges"><span aria-hidden="true">☆</span>Challenges</a>
+  <a href="#journal"><span aria-hidden="true">▤</span>Journal</a>
+</nav>
 </body>
 </html>

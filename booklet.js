@@ -1,7 +1,7 @@
 export const sections = [
   {
     "page": 1,
-    "title": "VIETNAM Adventure Passport",
+    "title": "Mum's 50th Adventure",
     "items": [
       {
         "id": "p1-1",
@@ -198,7 +198,7 @@ export const sections = [
   },
   {
     "page": 5,
-    "title": "My flight passport",
+    "title": "Flight to Vietnam",
     "items": [
       {
         "id": "p5-1",
@@ -233,7 +233,7 @@ export const sections = [
   },
   {
     "page": 6,
-    "title": "My flight passport",
+    "title": "Internal flights",
     "items": [
       {
         "id": "p6-1",
@@ -270,7 +270,7 @@ export const sections = [
   },
   {
     "page": 7,
-    "title": "My flight passport",
+    "title": "Homeward bound",
     "items": [
       {
         "id": "p7-1",
@@ -604,67 +604,78 @@ export const sections = [
         "id": "p12-2",
         "title": "Explore the Old Quarter",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "old-quarter"
       },
       {
         "id": "p12-3",
         "title": "Visit the Temple of Literature",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "temple-literature"
       },
       {
         "id": "p12-4",
         "title": "Watch a water puppet show",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "puppets"
       },
       {
         "id": "p12-5",
         "title": "Visit Hoa Lo Prison",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "hoa-lo"
       },
       {
         "id": "p12-6",
         "title": "Walk around Hoan Kiem Lake",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "hoan-kiem"
       },
       {
         "id": "p12-7",
         "title": "Visit Ngoc Son Temple",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "ngoc-son"
       },
       {
         "id": "p12-8",
         "title": "See St Joseph’s Cathedral",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "cathedral"
       },
       {
         "id": "p12-9",
         "title": "Explore the Imperial Citadel",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "citadel"
       },
       {
         "id": "p12-10",
         "title": "Visit the Ho Chi Minh Mausoleum",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "mausoleum"
       },
       {
         "id": "p12-11",
         "title": "Explore a night market",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "dong-xuan"
       },
       {
         "id": "p12-12",
         "title": "Cross a busy street safely",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "old-quarter"
       },
       {
         "id": "p12-13",
@@ -691,37 +702,43 @@ export const sections = [
         "id": "p13-2",
         "title": "Ask about the legend of the returned sword at Hoan Kiem Lake.",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "hoan-kiem"
       },
       {
         "id": "p13-3",
         "title": "Discover how scholars studied at the Temple of Literature.",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "temple-literature"
       },
       {
         "id": "p13-4",
         "title": "Learn why water puppetry began in rural villages.",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "puppets"
       },
       {
         "id": "p13-5",
         "title": "Look for traditional trades in the Old Quarter streets.",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "old-quarter"
       },
       {
         "id": "p13-6",
         "title": "Learn about Vietnam’s independence and modern history.",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "mausoleum"
       },
       {
         "id": "p13-7",
         "title": "Observe temple etiquette and ask about ancestor worship.",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "ngoc-son"
       },
       {
         "id": "p13-8",
@@ -748,61 +765,71 @@ export const sections = [
         "id": "p14-2",
         "title": "Sleep overnight on a cruise boat",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "lan-ha"
       },
       {
         "id": "p14-3",
         "title": "Kayak between limestone islands",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "kayak"
       },
       {
         "id": "p14-4",
         "title": "Explore lagoons and caves",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "lan-ha"
       },
       {
         "id": "p14-5",
         "title": "Visit a floating fishing village",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "lan-ha"
       },
       {
         "id": "p14-6",
         "title": "Cycle through Viet Hai village",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "cat-ba"
       },
       {
         "id": "p14-7",
         "title": "Trek to Navy Peak (weather permitting)",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "cat-ba"
       },
       {
         "id": "p14-8",
         "title": "Swim in Lan Ha Bay (weather permitting)",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "lan-ha"
       },
       {
         "id": "p14-9",
         "title": "Watch sunset from the boat",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "lan-ha"
       },
       {
         "id": "p14-10",
         "title": "Celebrate Christmas on the water",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "lan-ha"
       },
       {
         "id": "p14-11",
         "title": "Spot a wild animal or unusual bird",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "cat-ba"
       },
       {
         "id": "p14-12",
@@ -829,37 +856,43 @@ export const sections = [
         "id": "p15-2",
         "title": "Learn how fishing families live and work on the bay.",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "lan-ha"
       },
       {
         "id": "p15-3",
         "title": "Ask a guide how traditional fishing boats are used.",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "lan-ha"
       },
       {
         "id": "p15-4",
         "title": "Discover how seafood is prepared in a coastal community.",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "seafood"
       },
       {
         "id": "p15-5",
         "title": "Learn about daily life in Viet Hai village.",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "cat-ba"
       },
       {
         "id": "p15-6",
         "title": "Ask how tourism and conservation affect island livelihoods.",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "lan-ha"
       },
       {
         "id": "p15-7",
         "title": "Learn a local story about the limestone islands.",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "lan-ha"
       },
       {
         "id": "p15-8",
@@ -886,67 +919,78 @@ export const sections = [
         "id": "p16-2",
         "title": "Complete the three-day motorcycle Loop",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "ma-pi-leng"
       },
       {
         "id": "p16-3",
         "title": "Travel along Ma Pi Leng Pass",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "ma-pi-leng"
       },
       {
         "id": "p16-4",
         "title": "See Dong Van Karst Plateau",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "ma-pi-leng"
       },
       {
         "id": "p16-5",
         "title": "Explore a mountain village",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "ma-pi-leng"
       },
       {
         "id": "p16-6",
         "title": "Stay in a local mountain homestay",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "ma-pi-leng"
       },
       {
         "id": "p16-7",
         "title": "Visit an ethnic minority market",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "ma-pi-leng"
       },
       {
         "id": "p16-8",
         "title": "See the Nho Que River",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "nho-que"
       },
       {
         "id": "p16-9",
         "title": "Learn about a local ethnic community",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "ma-pi-leng"
       },
       {
         "id": "p16-10",
         "title": "Explore Ha Giang town and Km 0",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "ma-pi-leng"
       },
       {
         "id": "p16-11",
         "title": "Trek through a tea forest (optional)",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "ma-pi-leng"
       },
       {
         "id": "p16-12",
         "title": "Celebrate New Year’s Eve in Vietnam",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "tet"
       },
       {
         "id": "p16-13",
@@ -973,37 +1017,43 @@ export const sections = [
         "id": "p17-2",
         "title": "Ask your guide about the Hmong, Dao or Tay communities.",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "ma-pi-leng"
       },
       {
         "id": "p17-3",
         "title": "Learn about traditional clothing and textile patterns.",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "ma-pi-leng"
       },
       {
         "id": "p17-4",
         "title": "Discover how families farm steep mountain slopes.",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "ma-pi-leng"
       },
       {
         "id": "p17-5",
         "title": "Learn about the design of a traditional village home.",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "ma-pi-leng"
       },
       {
         "id": "p17-6",
         "title": "Try a local market greeting or learn about a regional craft.",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "ma-pi-leng"
       },
       {
         "id": "p17-7",
         "title": "Ask about tea-growing traditions and local hospitality.",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "ma-pi-leng"
       },
       {
         "id": "p17-8",
@@ -1030,67 +1080,78 @@ export const sections = [
         "id": "p18-2",
         "title": "Take an early morning Trang An boat trip",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "trang-an"
       },
       {
         "id": "p18-3",
         "title": "Float through limestone caves",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "trang-an"
       },
       {
         "id": "p18-4",
         "title": "Cycle through rice fields",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "ninh-binh"
       },
       {
         "id": "p18-5",
         "title": "Visit Bich Dong Pagoda at dawn",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "bich-dong"
       },
       {
         "id": "p18-6",
         "title": "Climb Hang Mua viewpoint",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "tam-coc"
       },
       {
         "id": "p18-7",
         "title": "Find the dragon at Hang Mua",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "tam-coc"
       },
       {
         "id": "p18-8",
         "title": "Visit Thai Vi Temple",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "tam-coc"
       },
       {
         "id": "p18-9",
         "title": "Explore Hoa Lu ancient capital",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "ninh-binh"
       },
       {
         "id": "p18-10",
         "title": "Visit Thung Nham Bird Park",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "ninh-binh"
       },
       {
         "id": "p18-11",
         "title": "Photograph a water buffalo",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "buffalo"
       },
       {
         "id": "p18-12",
         "title": "Watch sunset over limestone mountains",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "tam-coc"
       },
       {
         "id": "p18-13",
@@ -1117,37 +1178,43 @@ export const sections = [
         "id": "p19-2",
         "title": "Discover why Hoa Lu was once Vietnam’s capital.",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "ninh-binh"
       },
       {
         "id": "p19-3",
         "title": "Learn about Buddhist traditions at Bich Dong Pagoda.",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "bich-dong"
       },
       {
         "id": "p19-4",
         "title": "Ask about the history of Thai Vi Temple.",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "tam-coc"
       },
       {
         "id": "p19-5",
         "title": "Learn how rice is planted, harvested and prepared.",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "ninh-binh"
       },
       {
         "id": "p19-6",
         "title": "Ask a boat guide about life among the limestone mountains.",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "trang-an"
       },
       {
         "id": "p19-7",
         "title": "Observe a local craft or learn how village markets work.",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "tam-coc"
       },
       {
         "id": "p19-8",
@@ -1174,85 +1241,99 @@ export const sections = [
         "id": "p20-2",
         "title": "Explore the Ancient Town",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "hoi-an"
       },
       {
         "id": "p20-3",
         "title": "Watch the Hoi An Memories Show",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "hoi-an"
       },
       {
         "id": "p20-4",
         "title": "See lanterns light up at night",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "lanterns"
       },
       {
         "id": "p20-5",
         "title": "Visit the Japanese Covered Bridge",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "bridge"
       },
       {
         "id": "p20-6",
         "title": "Have something made by a local tailor",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "ao-dai"
       },
       {
         "id": "p20-7",
         "title": "Join a cooking class or food tour",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "seafood"
       },
       {
         "id": "p20-8",
         "title": "Kayak along the waterways",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "hoi-an"
       },
       {
         "id": "p20-9",
         "title": "Make a Vietnamese lantern",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "lanterns"
       },
       {
         "id": "p20-10",
         "title": "Explore the local food market",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "hoi-an"
       },
       {
         "id": "p20-11",
         "title": "Visit Tra Que vegetable village",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "tra-que"
       },
       {
         "id": "p20-12",
         "title": "Relax at An Bang Beach",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "an-bang"
       },
       {
         "id": "p20-13",
         "title": "Have a Vietnamese massage",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "hoi-an"
       },
       {
         "id": "p20-14",
         "title": "Ride in a traditional basket boat",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "hoi-an"
       },
       {
         "id": "p20-15",
         "title": "Explore My Son Sanctuary",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "my-son"
       },
       {
         "id": "p20-16",
@@ -1275,37 +1356,43 @@ export const sections = [
         "id": "p21-2",
         "title": "Discover how the old trading port connected different cultures.",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "hoi-an"
       },
       {
         "id": "p21-3",
         "title": "Learn the story of the Japanese Covered Bridge.",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "bridge"
       },
       {
         "id": "p21-4",
         "title": "Explore a historic assembly hall and its traditions.",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "hoi-an"
       },
       {
         "id": "p21-5",
         "title": "Learn how silk lanterns are made or make one yourself.",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "lanterns"
       },
       {
         "id": "p21-6",
         "title": "Ask a tailor about fabrics and traditional ao dai clothing.",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "ao-dai"
       },
       {
         "id": "p21-7",
         "title": "Discover the Cham heritage of My Son if you visit.",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "my-son"
       },
       {
         "id": "p21-8",
@@ -1332,67 +1419,78 @@ export const sections = [
         "id": "p22-2",
         "title": "Snorkel over a coral reef",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "reef"
       },
       {
         "id": "p22-3",
         "title": "Join a snorkelling or freediving boat trip",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "phu-quoc"
       },
       {
         "id": "p22-4",
         "title": "Identify five tropical fish",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "reef"
       },
       {
         "id": "p22-5",
         "title": "Watch sunset over the ocean",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "phu-quoc"
       },
       {
         "id": "p22-6",
         "title": "Swim at a tropical island beach",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "phu-quoc"
       },
       {
         "id": "p22-7",
         "title": "Explore the night market",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "night-market"
       },
       {
         "id": "p22-8",
         "title": "Visit a pepper farm",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "pepper"
       },
       {
         "id": "p22-9",
         "title": "Learn how fish sauce is made",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "fish-sauce"
       },
       {
         "id": "p22-10",
         "title": "Visit Sao Beach",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "phu-quoc"
       },
       {
         "id": "p22-11",
         "title": "Explore a different beach",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "phu-quoc"
       },
       {
         "id": "p22-12",
-        "title": "Enjoy a screen-free afternoon",
+        "title": "Laze by the pool",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "phu-quoc"
       },
       {
         "id": "p22-13",
@@ -1419,37 +1517,43 @@ export const sections = [
         "id": "p23-2",
         "title": "Learn how traditional fish sauce is fermented.",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "fish-sauce"
       },
       {
         "id": "p23-3",
         "title": "Discover how pepper is grown and harvested.",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "pepper"
       },
       {
         "id": "p23-4",
         "title": "Ask about the island’s fishing and night-market traditions.",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "night-market"
       },
       {
         "id": "p23-5",
         "title": "Learn about Dinh Cau and local beliefs about the sea.",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "phu-quoc"
       },
       {
         "id": "p23-6",
         "title": "Discover how pearl farming works, if visiting a farm.",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "pearl"
       },
       {
         "id": "p23-7",
         "title": "Ask a local about changes in island life over time.",
         "check": true,
-        "rate": true
+        "rate": true,
+        "photo": "phu-quoc"
       },
       {
         "id": "p23-8",
@@ -2128,6 +2232,11 @@ export const sections = [
         ]
       },
       {
+        "id": "p30-photo-with-mum",
+        "title": "Take a photo of yourself with Mum every day",
+        "check": true
+      },
+      {
         "id": "p30-2",
         "title": "A beautiful doorway",
         "check": true
@@ -2368,6 +2477,42 @@ export const sections = [
         "id": "p36-2",
         "attribution": "Rumi, Masnavi II, 1770 (trans. R. A. Nicholson)",
         "quote": "[Quote text illegible in the source PDF.]"
+      }
+    ]
+  },
+  {
+    "page": 37,
+    "title": "About Mum",
+    "items": [
+      {
+        "id": "about-mum-eyes",
+        "title": "What colour are Mum's eyes?",
+        "check": true
+      },
+      {
+        "id": "about-mum-dob",
+        "title": "What's Mum's date of birth?",
+        "check": true
+      },
+      {
+        "id": "about-mum-grandmother",
+        "title": "What was Mum's mum's full name?",
+        "check": true
+      },
+      {
+        "id": "about-mum-home",
+        "title": "What suburb was the family home in when Mum was born?",
+        "check": true
+      },
+      {
+        "id": "about-mum-horse",
+        "title": "What was the name of Mum's first horse?",
+        "check": true
+      },
+      {
+        "id": "about-mum-favourite-photo",
+        "title": "Send Mum your favourite photo of the two of you",
+        "check": true
       }
     ]
   }
