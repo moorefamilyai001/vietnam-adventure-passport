@@ -264,7 +264,15 @@ function render() {
   pages.dataset.route = route;
   pages.replaceChildren();
   if (!sections.length) pages.append(node('p', 'The verified booklet is awaiting import.'));
-  for (const section of sections.filter(page => page.page >= detail.first && page.page <= detail.last)) {
+  const destination = destinations.some(([id]) => id === route);
+  if (destination) {
+    const guidance = node('p', 'Suggested local visiting times. Check opening hours, holidays and conditions with your guide or venue.');
+    guidance.className = 'visit-guidance';
+    pages.append(guidance);
+  }
+  for (const section of sections.filter(page =>
+    (page.page >= detail.first && page.page <= detail.last) || page.destination === route
+  )) {
     const group = node('details');
     group.dataset.page = section.page ?? section.title;
     group.open = expanded.has(group.dataset.page) || (!expanded.size && section.page === detail.first);
@@ -272,6 +280,7 @@ function render() {
       ? (section.page === detail.first ? 'Activities' : 'Cultural discoveries')
       : section.title;
     group.append(node('summary', label));
+    if (section.intro) group.append(node('p', section.intro));
     for (const item of section.items) {
       const card = node('article');
       if (item.title) {
@@ -293,6 +302,13 @@ function render() {
         }
       }
       for (const paragraph of item.paragraphs ?? []) card.append(node('p', paragraph));
+      if (item.bestTime) {
+        const timing = node('div');
+        timing.className = 'visit-time';
+        timing.append(node('strong', 'Best time to visit'), node('span', item.bestTime));
+        if (item.timeReason) timing.append(node('p', item.timeReason));
+        card.append(timing);
+      }
       if (item.quote) {
         const quote = node('blockquote');
         quote.append(node('p', item.quote), node('footer', item.attribution));
@@ -365,6 +381,21 @@ function render() {
         card.append(label);
       }
       group.append(card);
+    }
+    if (section.sources?.length) {
+      const credits = node('div');
+      credits.className = 'visit-sources';
+      credits.append(node('strong', 'Destination guides'));
+      const list = node('ul');
+      for (const source of section.sources) {
+        const entry = node('li');
+        const link = node('a', source.label);
+        link.href = source.url;
+        entry.append(link);
+        list.append(entry);
+      }
+      credits.append(list);
+      group.append(credits);
     }
     pages.append(group);
   }

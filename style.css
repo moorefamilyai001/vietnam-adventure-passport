@@ -72,3 +72,11 @@ main h1{font-size:clamp(2.25rem,8vw,3.5rem);margin:.2rem 0 1rem}
 .stars button:focus-visible{outline-offset:-3px}
 
 #cover h1{font-size:clamp(1.75rem,6.8vw,3.6rem);max-width:13ch;overflow-wrap:anywhere}
+
+.visit-guidance{font-size:.85rem;color:#49695f;margin:.2rem 0 .8rem}
+.visit-time{border-left:3px solid #c9a568;background:#f5eddb;border-radius:.25rem;padding:.5rem .65rem;margin:.65rem 0}
+.visit-time strong{display:block;font-size:.77rem;color:#49695f}
+.visit-time span{display:block;font-weight:700;color:#173e37}
+.visit-time p{font-size:.86rem;line-height:1.4;margin:.25rem 0 0}
+.visit-sources{font-size:.85rem;margin:.9rem .3rem}
+.visit-sources ul{padding-left:1.2rem;margin:.35rem 0}

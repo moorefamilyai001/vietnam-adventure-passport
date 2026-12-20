@@ -605,77 +605,99 @@ export const sections = [
         "title": "Explore the Old Quarter",
         "check": true,
         "rate": true,
-        "photo": "old-quarter"
+        "photo": "old-quarter",
+        "bestTime": "6:30–8:30 am",
+        "timeReason": "Watch the neighbourhood wake up and enjoy quieter streets."
       },
       {
         "id": "p12-3",
         "title": "Visit the Temple of Literature",
         "check": true,
         "rate": true,
-        "photo": "temple-literature"
+        "photo": "temple-literature",
+        "bestTime": "8–9 am, when open",
+        "timeReason": "Arrive near winter opening time to enjoy the courtyards before larger groups."
       },
       {
         "id": "p12-4",
         "title": "Watch a water puppet show",
         "check": true,
         "rate": true,
-        "photo": "puppets"
+        "photo": "puppets",
+        "bestTime": "Late afternoon",
+        "timeReason": "Choose a scheduled performance and have dinner afterwards. Book ahead if possible."
       },
       {
         "id": "p12-5",
         "title": "Visit Hoa Lo Prison",
         "check": true,
         "rate": true,
-        "photo": "hoa-lo"
+        "photo": "hoa-lo",
+        "bestTime": "8–9:30 am, when open",
+        "timeReason": "Allow time to absorb the exhibits in a quieter setting."
       },
       {
         "id": "p12-6",
         "title": "Walk around Hoan Kiem Lake",
         "check": true,
         "rate": true,
-        "photo": "hoan-kiem"
+        "photo": "hoan-kiem",
+        "bestTime": "6–7:30 am",
+        "timeReason": "Watch morning exercises and tai chi by the water."
       },
       {
         "id": "p12-7",
         "title": "Visit Ngoc Son Temple",
         "check": true,
         "rate": true,
-        "photo": "ngoc-son"
+        "photo": "ngoc-son",
+        "bestTime": "7:30–9 am, when open",
+        "timeReason": "Enjoy the lake and temple before the busiest part of the day."
       },
       {
         "id": "p12-8",
         "title": "See St Joseph’s Cathedral",
         "check": true,
         "rate": true,
-        "photo": "cathedral"
+        "photo": "cathedral",
+        "bestTime": "8–9 am or 4–5 pm",
+        "timeReason": "Enjoy the exterior in softer light. Check service times before entering."
       },
       {
         "id": "p12-9",
         "title": "Explore the Imperial Citadel",
         "check": true,
         "rate": true,
-        "photo": "citadel"
+        "photo": "citadel",
+        "bestTime": "8–10 am, when open",
+        "timeReason": "Explore the grounds before groups arrive."
       },
       {
         "id": "p12-10",
         "title": "Visit the Ho Chi Minh Mausoleum",
         "check": true,
         "rate": true,
-        "photo": "mausoleum"
+        "photo": "mausoleum",
+        "bestTime": "8 am, on an opening day",
+        "timeReason": "Queues can build quickly. Check the official opening schedule and dress requirements."
       },
       {
         "id": "p12-11",
         "title": "Explore a night market",
         "check": true,
         "rate": true,
-        "photo": "dong-xuan"
+        "photo": "dong-xuan",
+        "bestTime": "7–9 pm on a market evening",
+        "timeReason": "Stalls and street food come alive. Check the market schedule."
       },
       {
         "id": "p12-12",
         "title": "Cross a busy street safely",
         "check": true,
         "rate": true,
-        "photo": "old-quarter"
+        "photo": "old-quarter",
+        "bestTime": "Daylight, outside rush hour",
+        "timeReason": "Find a designated crossing or traffic lights and cross together calmly."
       },
       {
         "id": "p12-13",
@@ -703,42 +725,54 @@ export const sections = [
         "title": "Ask about the legend of the returned sword at Hoan Kiem Lake.",
         "check": true,
         "rate": true,
-        "photo": "hoan-kiem"
+        "photo": "hoan-kiem",
+        "bestTime": "7–9 am",
+        "timeReason": "Ask about the legend while overlooking the lake or visiting Ngoc Son Temple."
       },
       {
         "id": "p13-3",
         "title": "Discover how scholars studied at the Temple of Literature.",
         "check": true,
         "rate": true,
-        "photo": "temple-literature"
+        "photo": "temple-literature",
+        "bestTime": "8–10 am, when open",
+        "timeReason": "Read the stone records and ask about the former university."
       },
       {
         "id": "p13-4",
         "title": "Learn why water puppetry began in rural villages.",
         "check": true,
         "rate": true,
-        "photo": "puppets"
+        "photo": "puppets",
+        "bestTime": "Late afternoon",
+        "timeReason": "Ask a guide or read about its origins around a scheduled show."
       },
       {
         "id": "p13-5",
         "title": "Look for traditional trades in the Old Quarter streets.",
         "check": true,
         "rate": true,
-        "photo": "old-quarter"
+        "photo": "old-quarter",
+        "bestTime": "8–10 am",
+        "timeReason": "Shops begin their traditional daily work. Ask before photographing."
       },
       {
         "id": "p13-6",
         "title": "Learn about Vietnam’s independence and modern history.",
         "check": true,
         "rate": true,
-        "photo": "mausoleum"
+        "photo": "mausoleum",
+        "bestTime": "8:30–11 am",
+        "timeReason": "Explore a museum or historic site while you have fresh attention."
       },
       {
         "id": "p13-7",
         "title": "Observe temple etiquette and ask about ancestor worship.",
         "check": true,
         "rate": true,
-        "photo": "ngoc-son"
+        "photo": "ngoc-son",
+        "bestTime": "At the start of a temple visit",
+        "timeReason": "Observe quietly and ask a guide about appropriate behaviour."
       },
       {
         "id": "p13-8",
@@ -766,70 +800,90 @@ export const sections = [
         "title": "Sleep overnight on a cruise boat",
         "check": true,
         "rate": true,
-        "photo": "lan-ha"
+        "photo": "lan-ha",
+        "bestTime": "Scheduled cruise check-in",
+        "timeReason": "Follow your boat's boarding instructions, then enjoy the evening on the bay."
       },
       {
         "id": "p14-3",
         "title": "Kayak between limestone islands",
         "check": true,
         "rate": true,
-        "photo": "kayak"
+        "photo": "kayak",
+        "bestTime": "7–9 am or an available daylight session",
+        "timeReason": "Morning can be peaceful. Follow the guide's weather and tide advice."
       },
       {
         "id": "p14-4",
         "title": "Explore lagoons and caves",
         "check": true,
         "rate": true,
-        "photo": "lan-ha"
+        "photo": "lan-ha",
+        "bestTime": "Mid-morning or the guide's approved time",
+        "timeReason": "Visibility and tide determine which caves are accessible."
       },
       {
         "id": "p14-5",
         "title": "Visit a floating fishing village",
         "check": true,
         "rate": true,
-        "photo": "lan-ha"
+        "photo": "lan-ha",
+        "bestTime": "7–9 am or on your guided cruise",
+        "timeReason": "Observe everyday fishing life respectfully, with permission."
       },
       {
         "id": "p14-6",
         "title": "Cycle through Viet Hai village",
         "check": true,
         "rate": true,
-        "photo": "cat-ba"
+        "photo": "cat-ba",
+        "bestTime": "8–10 am",
+        "timeReason": "Enjoy quieter village lanes and cooler cycling conditions."
       },
       {
         "id": "p14-7",
         "title": "Trek to Navy Peak (weather permitting)",
         "check": true,
         "rate": true,
-        "photo": "cat-ba"
+        "photo": "cat-ba",
+        "bestTime": "9–11 am, weather permitting",
+        "timeReason": "Let daylight and visibility improve. Only trek when the guide approves."
       },
       {
         "id": "p14-8",
         "title": "Swim in Lan Ha Bay (weather permitting)",
         "check": true,
         "rate": true,
-        "photo": "lan-ha"
+        "photo": "lan-ha",
+        "bestTime": "Late morning, if permitted",
+        "timeReason": "Check water temperature, tides and currents with the boat crew first."
       },
       {
         "id": "p14-9",
         "title": "Watch sunset from the boat",
         "check": true,
         "rate": true,
-        "photo": "lan-ha"
+        "photo": "lan-ha",
+        "bestTime": "30–45 minutes before sunset",
+        "timeReason": "Find a comfortable seat on the boat before the light changes."
       },
       {
         "id": "p14-10",
         "title": "Celebrate Christmas on the water",
         "check": true,
         "rate": true,
-        "photo": "lan-ha"
+        "photo": "lan-ha",
+        "bestTime": "Evening",
+        "timeReason": "Share a relaxed meal and time together, according to the cruise programme."
       },
       {
         "id": "p14-11",
         "title": "Spot a wild animal or unusual bird",
         "check": true,
         "rate": true,
-        "photo": "cat-ba"
+        "photo": "cat-ba",
+        "bestTime": "Early morning or late afternoon",
+        "timeReason": "Observe from a distance when wildlife may be active."
       },
       {
         "id": "p14-12",
@@ -857,42 +911,54 @@ export const sections = [
         "title": "Learn how fishing families live and work on the bay.",
         "check": true,
         "rate": true,
-        "photo": "lan-ha"
+        "photo": "lan-ha",
+        "bestTime": "7–10 am, on a guided visit",
+        "timeReason": "See daily work without intruding into homes."
       },
       {
         "id": "p15-3",
         "title": "Ask a guide how traditional fishing boats are used.",
         "check": true,
         "rate": true,
-        "photo": "lan-ha"
+        "photo": "lan-ha",
+        "bestTime": "Morning while on the water",
+        "timeReason": "Ask when the guide has time to explain boat design and fishing methods."
       },
       {
         "id": "p15-4",
         "title": "Discover how seafood is prepared in a coastal community.",
         "check": true,
         "rate": true,
-        "photo": "seafood"
+        "photo": "seafood",
+        "bestTime": "Before a lunch or dinner service",
+        "timeReason": "Ask about ingredients and techniques when staff are available."
       },
       {
         "id": "p15-5",
         "title": "Learn about daily life in Viet Hai village.",
         "check": true,
         "rate": true,
-        "photo": "cat-ba"
+        "photo": "cat-ba",
+        "bestTime": "8–10 am",
+        "timeReason": "Walk quietly through the village while residents begin their day."
       },
       {
         "id": "p15-6",
         "title": "Ask how tourism and conservation affect island livelihoods.",
         "check": true,
         "rate": true,
-        "photo": "lan-ha"
+        "photo": "lan-ha",
+        "bestTime": "During a quiet cruise break",
+        "timeReason": "Give your guide time for a thoughtful conversation."
       },
       {
         "id": "p15-7",
         "title": "Learn a local story about the limestone islands.",
         "check": true,
         "rate": true,
-        "photo": "lan-ha"
+        "photo": "lan-ha",
+        "bestTime": "Afternoon on deck",
+        "timeReason": "Ask for a story as the islands pass by."
       },
       {
         "id": "p15-8",
@@ -920,77 +986,99 @@ export const sections = [
         "title": "Complete the three-day motorcycle Loop",
         "check": true,
         "rate": true,
-        "photo": "ma-pi-leng"
+        "photo": "ma-pi-leng",
+        "bestTime": "Daylight each day",
+        "timeReason": "Follow the guide's departure plan, allowing for winter fog and rest breaks."
       },
       {
         "id": "p16-3",
         "title": "Travel along Ma Pi Leng Pass",
         "check": true,
         "rate": true,
-        "photo": "ma-pi-leng"
+        "photo": "ma-pi-leng",
+        "bestTime": "9–11 am if visibility is good",
+        "timeReason": "Morning mist may lift. Take breaks only at safe stopping points."
       },
       {
         "id": "p16-4",
         "title": "See Dong Van Karst Plateau",
         "check": true,
         "rate": true,
-        "photo": "ma-pi-leng"
+        "photo": "ma-pi-leng",
+        "bestTime": "Mid-morning to early afternoon",
+        "timeReason": "Winter daylight gives a better chance to appreciate the landscape."
       },
       {
         "id": "p16-5",
         "title": "Explore a mountain village",
         "check": true,
         "rate": true,
-        "photo": "ma-pi-leng"
+        "photo": "ma-pi-leng",
+        "bestTime": "8–10 am",
+        "timeReason": "Take a quiet walk while village routines unfold."
       },
       {
         "id": "p16-6",
         "title": "Stay in a local mountain homestay",
         "check": true,
         "rate": true,
-        "photo": "ma-pi-leng"
+        "photo": "ma-pi-leng",
+        "bestTime": "Late afternoon arrival",
+        "timeReason": "Settle in and share an evening with your hosts if invited."
       },
       {
         "id": "p16-7",
         "title": "Visit an ethnic minority market",
         "check": true,
         "rate": true,
-        "photo": "ma-pi-leng"
+        "photo": "ma-pi-leng",
+        "bestTime": "7–10 am on an actual market day",
+        "timeReason": "See local produce and trades early. Ask your guide which market operates that day."
       },
       {
         "id": "p16-8",
         "title": "See the Nho Que River",
         "check": true,
         "rate": true,
-        "photo": "nho-que"
+        "photo": "nho-que",
+        "bestTime": "Late morning or early afternoon",
+        "timeReason": "Better daylight for the canyon. Confirm boat and road conditions."
       },
       {
         "id": "p16-9",
         "title": "Learn about a local ethnic community",
         "check": true,
         "rate": true,
-        "photo": "ma-pi-leng"
+        "photo": "ma-pi-leng",
+        "bestTime": "After breakfast or afternoon tea",
+        "timeReason": "Make time for a respectful conversation through your guide."
       },
       {
         "id": "p16-10",
         "title": "Explore Ha Giang town and Km 0",
         "check": true,
         "rate": true,
-        "photo": "ma-pi-leng"
+        "photo": "ma-pi-leng",
+        "bestTime": "8–10 am or 3–4 pm",
+        "timeReason": "Explore town in pleasant daylight."
       },
       {
         "id": "p16-11",
         "title": "Trek through a tea forest (optional)",
         "check": true,
         "rate": true,
-        "photo": "ma-pi-leng"
+        "photo": "ma-pi-leng",
+        "bestTime": "9 am–1 pm with a guide",
+        "timeReason": "Allow mist to lift and make use of the warmer part of the day."
       },
       {
         "id": "p16-12",
         "title": "Celebrate New Year’s Eve in Vietnam",
         "check": true,
         "rate": true,
-        "photo": "tet"
+        "photo": "tet",
+        "bestTime": "Early evening",
+        "timeReason": "Enjoy dinner and local celebrations at your own pace."
       },
       {
         "id": "p16-13",
@@ -1018,42 +1106,54 @@ export const sections = [
         "title": "Ask your guide about the Hmong, Dao or Tay communities.",
         "check": true,
         "rate": true,
-        "photo": "ma-pi-leng"
+        "photo": "ma-pi-leng",
+        "bestTime": "During a daylight rest stop",
+        "timeReason": "Ask your guide to introduce communities and customs in context."
       },
       {
         "id": "p17-3",
         "title": "Learn about traditional clothing and textile patterns.",
         "check": true,
         "rate": true,
-        "photo": "ma-pi-leng"
+        "photo": "ma-pi-leng",
+        "bestTime": "9–11 am, by arrangement",
+        "timeReason": "Visit a craft cooperative when artisans are available."
       },
       {
         "id": "p17-4",
         "title": "Discover how families farm steep mountain slopes.",
         "check": true,
         "rate": true,
-        "photo": "ma-pi-leng"
+        "photo": "ma-pi-leng",
+        "bestTime": "9–11 am",
+        "timeReason": "Observe fields from paths in clear daylight."
       },
       {
         "id": "p17-5",
         "title": "Learn about the design of a traditional village home.",
         "check": true,
         "rate": true,
-        "photo": "ma-pi-leng"
+        "photo": "ma-pi-leng",
+        "bestTime": "Late morning, if invited",
+        "timeReason": "Ask permission before looking inside any home."
       },
       {
         "id": "p17-6",
         "title": "Try a local market greeting or learn about a regional craft.",
         "check": true,
         "rate": true,
-        "photo": "ma-pi-leng"
+        "photo": "ma-pi-leng",
+        "bestTime": "Early morning on market day",
+        "timeReason": "Greet vendors respectfully when they have a moment."
       },
       {
         "id": "p17-7",
         "title": "Ask about tea-growing traditions and local hospitality.",
         "check": true,
         "rate": true,
-        "photo": "ma-pi-leng"
+        "photo": "ma-pi-leng",
+        "bestTime": "Late morning or afternoon tea",
+        "timeReason": "Ask a producer or host about tea traditions."
       },
       {
         "id": "p17-8",
@@ -1081,77 +1181,99 @@ export const sections = [
         "title": "Take an early morning Trang An boat trip",
         "check": true,
         "rate": true,
-        "photo": "trang-an"
+        "photo": "trang-an",
+        "bestTime": "7:30–9 am, when boats operate",
+        "timeReason": "Earlier departures can be quieter. Allow two to three hours."
       },
       {
         "id": "p18-3",
         "title": "Float through limestone caves",
         "check": true,
         "rate": true,
-        "photo": "trang-an"
+        "photo": "trang-an",
+        "bestTime": "Early morning, on an approved boat route",
+        "timeReason": "Enjoy calmer surroundings and let the boat operator judge conditions."
       },
       {
         "id": "p18-4",
         "title": "Cycle through rice fields",
         "check": true,
         "rate": true,
-        "photo": "ninh-binh"
+        "photo": "ninh-binh",
+        "bestTime": "8–10 am or 3–4:30 pm",
+        "timeReason": "Cycle on quiet paths with good daylight."
       },
       {
         "id": "p18-5",
         "title": "Visit Bich Dong Pagoda at dawn",
         "check": true,
         "rate": true,
-        "photo": "bich-dong"
+        "photo": "bich-dong",
+        "bestTime": "7–8 am, once daylight and access permit",
+        "timeReason": "Enjoy a peaceful approach, with care on damp steps."
       },
       {
         "id": "p18-6",
         "title": "Climb Hang Mua viewpoint",
         "check": true,
         "rate": true,
-        "photo": "tam-coc"
+        "photo": "tam-coc",
+        "bestTime": "7:30–9 am in clear, dry conditions",
+        "timeReason": "Climb before larger groups, allowing winter mist to clear."
       },
       {
         "id": "p18-7",
         "title": "Find the dragon at Hang Mua",
         "check": true,
         "rate": true,
-        "photo": "tam-coc"
+        "photo": "tam-coc",
+        "bestTime": "During the Hang Mua climb",
+        "timeReason": "Enjoy the ridge in daylight and stay away from slippery edges."
       },
       {
         "id": "p18-8",
         "title": "Visit Thai Vi Temple",
         "check": true,
         "rate": true,
-        "photo": "tam-coc"
+        "photo": "tam-coc",
+        "bestTime": "7–9 am, when open",
+        "timeReason": "Enjoy the temple and countryside in a quieter part of the day."
       },
       {
         "id": "p18-9",
         "title": "Explore Hoa Lu ancient capital",
         "check": true,
         "rate": true,
-        "photo": "ninh-binh"
+        "photo": "ninh-binh",
+        "bestTime": "8–10 am, when open",
+        "timeReason": "Take your time at the temples before larger groups."
       },
       {
         "id": "p18-10",
         "title": "Visit Thung Nham Bird Park",
         "check": true,
         "rate": true,
-        "photo": "ninh-binh"
+        "photo": "ninh-binh",
+        "bestTime": "Late afternoon, before closing",
+        "timeReason": "Birds may return towards roosts. Ask staff about the best viewing time."
       },
       {
         "id": "p18-11",
         "title": "Photograph a water buffalo",
         "check": true,
         "rate": true,
-        "photo": "buffalo"
+        "photo": "buffalo",
+        "bestTime": "Morning or late afternoon",
+        "timeReason": "Watch from the path and ask permission if animals are being tended."
       },
       {
         "id": "p18-12",
         "title": "Watch sunset over limestone mountains",
         "check": true,
         "rate": true,
-        "photo": "tam-coc"
+        "photo": "tam-coc",
+        "bestTime": "30–45 minutes before sunset",
+        "timeReason": "Choose a safe level viewpoint before dusk."
       },
       {
         "id": "p18-13",
@@ -1179,42 +1301,54 @@ export const sections = [
         "title": "Discover why Hoa Lu was once Vietnam’s capital.",
         "check": true,
         "rate": true,
-        "photo": "ninh-binh"
+        "photo": "ninh-binh",
+        "bestTime": "8–10 am",
+        "timeReason": "Ask a guide about the ancient capital as you visit its temples."
       },
       {
         "id": "p19-3",
         "title": "Learn about Buddhist traditions at Bich Dong Pagoda.",
         "check": true,
         "rate": true,
-        "photo": "bich-dong"
+        "photo": "bich-dong",
+        "bestTime": "7–9 am, when open",
+        "timeReason": "Watch respectfully and keep your voice low around worshippers."
       },
       {
         "id": "p19-4",
         "title": "Ask about the history of Thai Vi Temple.",
         "check": true,
         "rate": true,
-        "photo": "tam-coc"
+        "photo": "tam-coc",
+        "bestTime": "8–10 am",
+        "timeReason": "Combine a quiet temple visit with a countryside walk."
       },
       {
         "id": "p19-5",
         "title": "Learn how rice is planted, harvested and prepared.",
         "check": true,
         "rate": true,
-        "photo": "ninh-binh"
+        "photo": "ninh-binh",
+        "bestTime": "Mid-morning",
+        "timeReason": "Ask a local guide about the growing cycle. Winter fields vary with planting."
       },
       {
         "id": "p19-6",
         "title": "Ask a boat guide about life among the limestone mountains.",
         "check": true,
         "rate": true,
-        "photo": "trang-an"
+        "photo": "trang-an",
+        "bestTime": "During a daylight boat trip",
+        "timeReason": "Let the boat guide share stories when it is safe to talk."
       },
       {
         "id": "p19-7",
         "title": "Observe a local craft or learn how village markets work.",
         "check": true,
         "rate": true,
-        "photo": "tam-coc"
+        "photo": "tam-coc",
+        "bestTime": "8–10 am",
+        "timeReason": "Explore a working market or arranged craft visit before midday."
       },
       {
         "id": "p19-8",
@@ -1242,98 +1376,126 @@ export const sections = [
         "title": "Explore the Ancient Town",
         "check": true,
         "rate": true,
-        "photo": "hoi-an"
+        "photo": "hoi-an",
+        "bestTime": "6:30–8 am for streets, later for interiors",
+        "timeReason": "Early light and quieter streets make wandering easy. Check heritage ticketed-site hours."
       },
       {
         "id": "p20-3",
         "title": "Watch the Hoi An Memories Show",
         "check": true,
         "rate": true,
-        "photo": "hoi-an"
+        "photo": "hoi-an",
+        "bestTime": "Evening at the scheduled show time",
+        "timeReason": "Reserve seats and check the performance calendar."
       },
       {
         "id": "p20-4",
         "title": "See lanterns light up at night",
         "check": true,
         "rate": true,
-        "photo": "lanterns"
+        "photo": "lanterns",
+        "bestTime": "6–8 pm",
+        "timeReason": "Lanterns glow after dark. Walk away from the busiest riverside stretches for quieter views."
       },
       {
         "id": "p20-5",
         "title": "Visit the Japanese Covered Bridge",
         "check": true,
         "rate": true,
-        "photo": "bridge"
+        "photo": "bridge",
+        "bestTime": "7:30–9 am, when accessible",
+        "timeReason": "See the landmark in soft light before crowds."
       },
       {
         "id": "p20-6",
         "title": "Have something made by a local tailor",
         "check": true,
         "rate": true,
-        "photo": "ao-dai"
+        "photo": "ao-dai",
+        "bestTime": "First morning of your stay",
+        "timeReason": "Leave enough time for measuring, fittings and adjustments."
       },
       {
         "id": "p20-7",
         "title": "Join a cooking class or food tour",
         "check": true,
         "rate": true,
-        "photo": "seafood"
+        "photo": "seafood",
+        "bestTime": "Morning class or guided market tour",
+        "timeReason": "See fresh produce and enjoy the cooking before lunch."
       },
       {
         "id": "p20-8",
         "title": "Kayak along the waterways",
         "check": true,
         "rate": true,
-        "photo": "hoi-an"
+        "photo": "hoi-an",
+        "bestTime": "7–9 am, if conditions allow",
+        "timeReason": "Early daylight can be pleasant. Follow the operator's river and weather advice."
       },
       {
         "id": "p20-9",
         "title": "Make a Vietnamese lantern",
         "check": true,
         "rate": true,
-        "photo": "lanterns"
+        "photo": "lanterns",
+        "bestTime": "10 am–noon, by arrangement",
+        "timeReason": "Enjoy a relaxed creative session outside the busiest evening hours."
       },
       {
         "id": "p20-10",
         "title": "Explore the local food market",
         "check": true,
         "rate": true,
-        "photo": "hoi-an"
+        "photo": "hoi-an",
+        "bestTime": "7–9 am",
+        "timeReason": "Produce and everyday market life are at their liveliest."
       },
       {
         "id": "p20-11",
         "title": "Visit Tra Que vegetable village",
         "check": true,
         "rate": true,
-        "photo": "tra-que"
+        "photo": "tra-que",
+        "bestTime": "6:30–9 am",
+        "timeReason": "See local gardeners at work and enjoy cooler cycling weather."
       },
       {
         "id": "p20-12",
         "title": "Relax at An Bang Beach",
         "check": true,
         "rate": true,
-        "photo": "an-bang"
+        "photo": "an-bang",
+        "bestTime": "8–10 am or 3–4:30 pm",
+        "timeReason": "Enjoy the quieter beach. Check surf and swimming conditions."
       },
       {
         "id": "p20-13",
         "title": "Have a Vietnamese massage",
         "check": true,
         "rate": true,
-        "photo": "hoi-an"
+        "photo": "hoi-an",
+        "bestTime": "Mid-afternoon or evening",
+        "timeReason": "A pleasant rest after walking or cycling. Book ahead if needed."
       },
       {
         "id": "p20-14",
         "title": "Ride in a traditional basket boat",
         "check": true,
         "rate": true,
-        "photo": "hoi-an"
+        "photo": "hoi-an",
+        "bestTime": "8–10 am, when tours run",
+        "timeReason": "Try an early departure and ask for a quieter route."
       },
       {
         "id": "p20-15",
         "title": "Explore My Son Sanctuary",
         "check": true,
         "rate": true,
-        "photo": "my-son"
+        "photo": "my-son",
+        "bestTime": "At opening, around 7–8 am if available",
+        "timeReason": "Cooler conditions and fewer groups. Check the site's schedule."
       },
       {
         "id": "p20-16",
@@ -1357,42 +1519,54 @@ export const sections = [
         "title": "Discover how the old trading port connected different cultures.",
         "check": true,
         "rate": true,
-        "photo": "hoi-an"
+        "photo": "hoi-an",
+        "bestTime": "8–10 am",
+        "timeReason": "Walk the historic streets and visit heritage buildings as they open."
       },
       {
         "id": "p21-3",
         "title": "Learn the story of the Japanese Covered Bridge.",
         "check": true,
         "rate": true,
-        "photo": "bridge"
+        "photo": "bridge",
+        "bestTime": "8–9 am",
+        "timeReason": "Read about the bridge's history before the busiest hours."
       },
       {
         "id": "p21-4",
         "title": "Explore a historic assembly hall and its traditions.",
         "check": true,
         "rate": true,
-        "photo": "hoi-an"
+        "photo": "hoi-an",
+        "bestTime": "9–10 am, when open",
+        "timeReason": "Take time to appreciate the assembly hall's details."
       },
       {
         "id": "p21-5",
         "title": "Learn how silk lanterns are made or make one yourself.",
         "check": true,
         "rate": true,
-        "photo": "lanterns"
+        "photo": "lanterns",
+        "bestTime": "10 am–noon, by arrangement",
+        "timeReason": "Ask an artisan to demonstrate the process."
       },
       {
         "id": "p21-6",
         "title": "Ask a tailor about fabrics and traditional ao dai clothing.",
         "check": true,
         "rate": true,
-        "photo": "ao-dai"
+        "photo": "ao-dai",
+        "bestTime": "Morning fitting or a quiet afternoon",
+        "timeReason": "Ask about fabric and áo dài traditions while a tailor has time."
       },
       {
         "id": "p21-7",
         "title": "Discover the Cham heritage of My Son if you visit.",
         "check": true,
         "rate": true,
-        "photo": "my-son"
+        "photo": "my-son",
+        "bestTime": "Early morning at the sanctuary",
+        "timeReason": "Visit with a guide in cooler weather to explore Cham history."
       },
       {
         "id": "p21-8",
@@ -1420,77 +1594,99 @@ export const sections = [
         "title": "Snorkel over a coral reef",
         "check": true,
         "rate": true,
-        "photo": "reef"
+        "photo": "reef",
+        "bestTime": "7:30–10 am, operator permitting",
+        "timeReason": "Morning trips can be pleasant. Visibility, tides and sea conditions determine the safest time."
       },
       {
         "id": "p22-3",
         "title": "Join a snorkelling or freediving boat trip",
         "check": true,
         "rate": true,
-        "photo": "phu-quoc"
+        "photo": "phu-quoc",
+        "bestTime": "Morning half-day departure",
+        "timeReason": "Allow time for the boat journey and reef visit. Follow the crew's instructions."
       },
       {
         "id": "p22-4",
         "title": "Identify five tropical fish",
         "check": true,
         "rate": true,
-        "photo": "reef"
+        "photo": "reef",
+        "bestTime": "During your guided morning snorkel",
+        "timeReason": "Look without touching coral or disturbing marine life."
       },
       {
         "id": "p22-5",
         "title": "Watch sunset over the ocean",
         "check": true,
         "rate": true,
-        "photo": "phu-quoc"
+        "photo": "phu-quoc",
+        "bestTime": "30–45 minutes before sunset",
+        "timeReason": "Choose a west-facing beach and enjoy the changing light."
       },
       {
         "id": "p22-6",
         "title": "Swim at a tropical island beach",
         "check": true,
         "rate": true,
-        "photo": "phu-quoc"
+        "photo": "phu-quoc",
+        "bestTime": "8–10 am or 3–4:30 pm",
+        "timeReason": "Go when supervised conditions are suitable and avoid the strongest midday sun."
       },
       {
         "id": "p22-7",
         "title": "Explore the night market",
         "check": true,
         "rate": true,
-        "photo": "night-market"
+        "photo": "night-market",
+        "bestTime": "6–8 pm",
+        "timeReason": "Enjoy fresh food and colourful stalls. Go earlier for a quieter meal."
       },
       {
         "id": "p22-8",
         "title": "Visit a pepper farm",
         "check": true,
         "rate": true,
-        "photo": "pepper"
+        "photo": "pepper",
+        "bestTime": "9–11 am, by arrangement",
+        "timeReason": "Ask about cultivation while avoiding the hottest hours."
       },
       {
         "id": "p22-9",
         "title": "Learn how fish sauce is made",
         "check": true,
         "rate": true,
-        "photo": "fish-sauce"
+        "photo": "fish-sauce",
+        "bestTime": "9–11 am, when tours run",
+        "timeReason": "Arrange a producer visit so you can ask about the wooden vats and fermentation."
       },
       {
         "id": "p22-10",
         "title": "Visit Sao Beach",
         "check": true,
         "rate": true,
-        "photo": "phu-quoc"
+        "photo": "phu-quoc",
+        "bestTime": "Early morning on a weekday",
+        "timeReason": "Arrive before busy beach tours and check water conditions."
       },
       {
         "id": "p22-11",
         "title": "Explore a different beach",
         "check": true,
         "rate": true,
-        "photo": "phu-quoc"
+        "photo": "phu-quoc",
+        "bestTime": "Morning or late afternoon",
+        "timeReason": "Try a quieter stretch of beach and explore in comfortable light."
       },
       {
         "id": "p22-12",
         "title": "Laze by the pool",
         "check": true,
         "rate": true,
-        "photo": "phu-quoc"
+        "photo": "phu-quoc",
+        "bestTime": "Late morning or late afternoon",
+        "timeReason": "Take a leisurely pool break, with shade and sun protection."
       },
       {
         "id": "p22-13",
@@ -1518,42 +1714,54 @@ export const sections = [
         "title": "Learn how traditional fish sauce is fermented.",
         "check": true,
         "rate": true,
-        "photo": "fish-sauce"
+        "photo": "fish-sauce",
+        "bestTime": "9–11 am, by arrangement",
+        "timeReason": "Visit a working barrelhouse and ask how the process varies through the year."
       },
       {
         "id": "p23-3",
         "title": "Discover how pepper is grown and harvested.",
         "check": true,
         "rate": true,
-        "photo": "pepper"
+        "photo": "pepper",
+        "bestTime": "9–11 am, by arrangement",
+        "timeReason": "See the vines and ask about growing and harvesting pepper."
       },
       {
         "id": "p23-4",
         "title": "Ask about the island’s fishing and night-market traditions.",
         "check": true,
         "rate": true,
-        "photo": "night-market"
+        "photo": "night-market",
+        "bestTime": "Early evening at the market",
+        "timeReason": "Ask vendors about their food or family trades when they are free to talk."
       },
       {
         "id": "p23-5",
         "title": "Learn about Dinh Cau and local beliefs about the sea.",
         "check": true,
         "rate": true,
-        "photo": "phu-quoc"
+        "photo": "phu-quoc",
+        "bestTime": "Morning or late afternoon, when open",
+        "timeReason": "Visit Dinh Cau quietly and observe the sea and shrine."
       },
       {
         "id": "p23-6",
         "title": "Discover how pearl farming works, if visiting a farm.",
         "check": true,
         "rate": true,
-        "photo": "pearl"
+        "photo": "pearl",
+        "bestTime": "10 am–noon, by arrangement",
+        "timeReason": "Ask for a demonstration at a pearl farm if it welcomes visitors."
       },
       {
         "id": "p23-7",
         "title": "Ask a local about changes in island life over time.",
         "check": true,
         "rate": true,
-        "photo": "phu-quoc"
+        "photo": "phu-quoc",
+        "bestTime": "Late afternoon over a drink",
+        "timeReason": "Give a willing host time for an unhurried conversation."
       },
       {
         "id": "p23-8",
@@ -2513,6 +2721,326 @@ export const sections = [
         "id": "about-mum-favourite-photo",
         "title": "Send Mum your favourite photo of the two of you",
         "check": true
+      }
+    ]
+  },
+  {
+    "page": 38,
+    "destination": "hanoi",
+    "title": "The Vietnam Less Travelled",
+    "intro": "Quiet moments and local discoveries. These are optional ideas to explore at your own pace.",
+    "sources": [
+      {
+        "label": "Hanoi tourism - attractions",
+        "url": "https://vietnam.travel/things-to-do/11-must-see-attractions-ha-noi/"
+      },
+      {
+        "label": "Old Quarter and lake",
+        "url": "https://vietnam.travel/things-to-do/explore-old-quarter-your-way/"
+      },
+      {
+        "label": "Huu Tiep Lake",
+        "url": "https://sovhtt.hanoi.gov.vn/en/huu-tiep-lake-national-historical-site-a-living-testimony-to-the-heroic-victory-of-the-capitals-army-and-people/"
+      },
+      {
+        "label": "Fine Arts Museum",
+        "url": "https://vietnam.travel/things-to-do/best-museums-vietnam/"
+      }
+    ],
+    "items": [
+      {
+        "id": "quiet-hanoi-1",
+        "title": "Wander Ngoc Ha's village lanes and Huu Tiep Lake",
+        "bestTime": "7–9 am",
+        "timeReason": "Follow public lanes around the lake and reflect on the area's wartime history. Be mindful that this is a residential neighbourhood."
+      },
+      {
+        "id": "quiet-hanoi-2",
+        "title": "Explore the National Fine Arts Museum",
+        "bestTime": "9–11 am, when open",
+        "timeReason": "Look for lacquer, silk and paintings. Choose one artwork each and discuss what drew you to it."
+      },
+      {
+        "id": "quiet-hanoi-3",
+        "title": "Join the morning rhythm at Hoan Kiem Lake",
+        "bestTime": "6–7:30 am",
+        "timeReason": "Sit together and observe exercise, conversation and the city waking up. Join in only if invited."
+      },
+      {
+        "id": "quiet-hanoi-4",
+        "title": "Pause in a traditional tea house",
+        "bestTime": "2–4 pm",
+        "timeReason": "Choose a quiet local café, sip tea and share a thought from the day."
+      },
+      {
+        "id": "quiet-hanoi-5",
+        "title": "Explore the Temple of Literature's quieter courtyards",
+        "bestTime": "8–9 am, when open",
+        "timeReason": "Take time to notice scholarly traditions and sit quietly where permitted."
+      }
+    ]
+  },
+  {
+    "page": 39,
+    "destination": "cat-ba",
+    "title": "The Vietnam Less Travelled",
+    "intro": "Quiet moments and local discoveries. These are optional ideas to explore at your own pace.",
+    "sources": [
+      {
+        "label": "Lan Ha Bay",
+        "url": "https://vietnam.travel/things-to-do/lan-ha-bay-gliding-through-emerald-waters/"
+      },
+      {
+        "label": "Cat Ba and Viet Hai",
+        "url": "https://vietnam.travel/things-to-do/7-incredible-islands-vietnam/"
+      }
+    ],
+    "items": [
+      {
+        "id": "quiet-cat-ba-1",
+        "title": "Discover Cái Bèo fishing community with a guide",
+        "bestTime": "7–9 am or the cruise's scheduled visit",
+        "timeReason": "Observe working boats and everyday island livelihoods. Ask before photographing people."
+      },
+      {
+        "id": "quiet-cat-ba-2",
+        "title": "Cycle slowly through Viet Hai village",
+        "bestTime": "8–10 am",
+        "timeReason": "Stop to notice gardens and farming life, and buy something locally if a shop is open."
+      },
+      {
+        "id": "quiet-cat-ba-3",
+        "title": "Paddle a quiet lagoon",
+        "bestTime": "7–9 am, if the crew approves",
+        "timeReason": "Take a gentle guided paddle and listen to the water. Tides and weather determine the route."
+      },
+      {
+        "id": "quiet-cat-ba-4",
+        "title": "Watch the bay wake up without a camera",
+        "bestTime": "Around sunrise from the boat",
+        "timeReason": "Find a sheltered place on deck and enjoy the changing light together."
+      },
+      {
+        "id": "quiet-cat-ba-5",
+        "title": "Listen to a local guide's stories of the sea",
+        "bestTime": "During an afternoon cruise break",
+        "timeReason": "Ask how island life has changed and how people care for the bay."
+      }
+    ]
+  },
+  {
+    "page": 40,
+    "destination": "ha-giang",
+    "title": "The Vietnam Less Travelled",
+    "intro": "Quiet moments and local discoveries. These are optional ideas to explore at your own pace.",
+    "sources": [
+      {
+        "label": "Northern Vietnam and the Loop",
+        "url": "https://vietnam.travel/things-to-do/things-do-north-vietnam/"
+      },
+      {
+        "label": "Community tourism and Nam Dam",
+        "url": "https://vietnam.travel/things-to-do/community-based-tourism-vietnam/"
+      },
+      {
+        "label": "Thon Tha tourism guide",
+        "url": "https://dulichtuyenquang.gov.vn/vanban/dulichHG.pdf#page=19"
+      },
+      {
+        "label": "Lung Tam weaving",
+        "url": "https://dantoc.vietnamtourism.gov.vn/en/lung-tam-brocade-weaving-village-of-mong-people-in-ha-giang/"
+      },
+      {
+        "label": "Lung Vai tea village",
+        "url": "https://nongthon.vietnamtourism.gov.vn/lung-vai-ancient-tea-village-on-the-side-of-ha-giang-city/?lang=en"
+      }
+    ],
+    "items": [
+      {
+        "id": "quiet-ha-giang-1",
+        "title": "Walk through Thon Tha's Tay village",
+        "bestTime": "8–10 am, by arrangement",
+        "timeReason": "Explore public village paths and appreciate stilt houses with a local guide."
+      },
+      {
+        "id": "quiet-ha-giang-2",
+        "title": "Meet the artisans of Lung Tam",
+        "bestTime": "9–11 am, by arrangement",
+        "timeReason": "Learn about Hmong hemp weaving, dyeing and the time involved in making cloth."
+      },
+      {
+        "id": "quiet-ha-giang-3",
+        "title": "Visit Nam Dam village",
+        "bestTime": "9–11 am, with your guide",
+        "timeReason": "Discover Dao architecture and community-run homestays. Ask permission before entering a home."
+      },
+      {
+        "id": "quiet-ha-giang-4",
+        "title": "Discover Lung Vai's ancient tea traditions",
+        "bestTime": "9 am–1 pm, with a local guide",
+        "timeReason": "Learn about Shan Tuyet tea and arrange a daylight outing appropriate for winter conditions."
+      },
+      {
+        "id": "quiet-ha-giang-5",
+        "title": "Share a meal with a local host",
+        "bestTime": "6–7:30 pm, if invited",
+        "timeReason": "Try regional dishes and allow conversation to happen naturally."
+      }
+    ]
+  },
+  {
+    "page": 41,
+    "destination": "tam-coc",
+    "title": "The Vietnam Less Travelled",
+    "intro": "Quiet moments and local discoveries. These are optional ideas to explore at your own pace.",
+    "sources": [
+      {
+        "label": "Ninh Binh nature guide",
+        "url": "https://vietnam.travel/things-to-do/ninh-binh-an-oasis-nature-lovers/"
+      },
+      {
+        "label": "Ninh Binh activities",
+        "url": "https://vietnam.travel/things-to-do/10-must-do-activities-ninh-binh/"
+      },
+      {
+        "label": "Thai Vi Temple",
+        "url": "https://dulichninhbinh.com.vn/en/item/1847"
+      }
+    ],
+    "items": [
+      {
+        "id": "quiet-tam-coc-1",
+        "title": "Explore Van Long Nature Reserve",
+        "bestTime": "3–4:30 pm, before boats stop running",
+        "timeReason": "Enjoy a gentle boat ride through the wetlands. Look for birds and langurs without expecting a sighting."
+      },
+      {
+        "id": "quiet-tam-coc-2",
+        "title": "Cycle the lanes around Thai Vi Temple",
+        "bestTime": "7:30–9:30 am",
+        "timeReason": "Travel at a gentle pace past village homes and limestone mountains."
+      },
+      {
+        "id": "quiet-tam-coc-3",
+        "title": "Visit Bich Dong slowly",
+        "bestTime": "7–8 am, when access is safe",
+        "timeReason": "Enjoy the quiet approach and temple courtyards. Dress respectfully and watch for wet stone steps."
+      },
+      {
+        "id": "quiet-tam-coc-4",
+        "title": "Share a local breakfast in Tam Coc",
+        "bestTime": "7–9 am",
+        "timeReason": "Try an everyday breakfast and watch the village begin its day."
+      },
+      {
+        "id": "quiet-tam-coc-5",
+        "title": "Read or sketch beside the rice fields",
+        "bestTime": "3–4:30 pm",
+        "timeReason": "Find a public place to sit with views of the limestone mountains and make room for quiet."
+      }
+    ]
+  },
+  {
+    "page": 42,
+    "destination": "hoi-an",
+    "title": "The Vietnam Less Travelled",
+    "intro": "Quiet moments and local discoveries. These are optional ideas to explore at your own pace.",
+    "sources": [
+      {
+        "label": "Hoi An destination guide",
+        "url": "https://vietnam.travel/place-to-go/central-vietnam/hoi-an/"
+      },
+      {
+        "label": "Quang Nam community tourism",
+        "url": "https://vietnam.travel/things-to-do/have-yourself-an-eco-friendly-nature-travel-quang-nam/"
+      },
+      {
+        "label": "Thanh Ha pottery",
+        "url": "https://danangfantasticity.com/en/see-and-do/the-craft-of-thanh-ha-pottery-in-hoi-an"
+      }
+    ],
+    "items": [
+      {
+        "id": "quiet-hoi-an-1",
+        "title": "Meet the carpenters of Kim Bong village",
+        "bestTime": "8–10 am, by arrangement",
+        "timeReason": "Observe woodworkers and boat-building traditions. Ask before entering an active workshop."
+      },
+      {
+        "id": "quiet-hoi-an-2",
+        "title": "Explore Thanh Ha pottery village",
+        "bestTime": "8–10 am, when open",
+        "timeReason": "Learn how clay is shaped and fired. Try a workshop if a potter is available."
+      },
+      {
+        "id": "quiet-hoi-an-3",
+        "title": "Spend time in Tra Nhieu village",
+        "bestTime": "8–11 am, by arrangement",
+        "timeReason": "Cycle quietly and learn about fishing, village crafts and woven mats from willing hosts."
+      },
+      {
+        "id": "quiet-hoi-an-4",
+        "title": "Walk or cycle around Tra Que's herb gardens",
+        "bestTime": "6:30–9 am",
+        "timeReason": "Notice the morning farming routines and ask before entering growing plots."
+      },
+      {
+        "id": "quiet-hoi-an-5",
+        "title": "Explore Cam Thanh's peaceful waterways",
+        "bestTime": "7:30–9:30 am, if conditions permit",
+        "timeReason": "Choose a quiet guided route and pause to observe mangrove and river life."
+      }
+    ]
+  },
+  {
+    "page": 43,
+    "destination": "phu-quoc",
+    "title": "The Vietnam Less Travelled",
+    "intro": "Quiet moments and local discoveries. These are optional ideas to explore at your own pace.",
+    "sources": [
+      {
+        "label": "Phu Quoc nature guide",
+        "url": "https://vietnam.travel/things-to-do/phu-quoc-nature/"
+      },
+      {
+        "label": "Island destination guide",
+        "url": "https://vietnam.travel/place-to-go/mekong-delta/phu-quoc/"
+      },
+      {
+        "label": "Phu Quoc fish sauce",
+        "url": "https://vietnam.travel/things-to-do/vietnam-fish-sauce/"
+      }
+    ],
+    "items": [
+      {
+        "id": "quiet-phu-quoc-1",
+        "title": "Visit the fishing community around Ganh Dau",
+        "bestTime": "7–9 am, with local guidance",
+        "timeReason": "Observe harbour life from public paths and ask before photographing workers."
+      },
+      {
+        "id": "quiet-phu-quoc-2",
+        "title": "Walk in Phu Quoc National Park",
+        "bestTime": "7–10 am, with a local guide",
+        "timeReason": "Choose an accessible approved trail and listen for birds in the cooler hours."
+      },
+      {
+        "id": "quiet-phu-quoc-3",
+        "title": "Discover the island's traditional pepper gardens",
+        "bestTime": "9–11 am, by arrangement",
+        "timeReason": "Ask a producer about harvesting, drying and what makes local pepper distinctive."
+      },
+      {
+        "id": "quiet-phu-quoc-4",
+        "title": "Explore a traditional fish sauce barrelhouse",
+        "bestTime": "9–11 am, when visitor tours run",
+        "timeReason": "Learn how anchovies, salt and time create the island's distinctive seasoning."
+      },
+      {
+        "id": "quiet-phu-quoc-5",
+        "title": "Share a quiet sunset at Ong Lang Beach",
+        "bestTime": "30–45 minutes before sunset",
+        "timeReason": "Bring a journal or sit together and reflect on the adventure."
       }
     ]
   }

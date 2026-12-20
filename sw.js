@@ -1,5 +1,5 @@
 const prefix = 'vietnam-passport:' + self.registration.scope + ':';
-const cacheName = prefix + 'v14';
+const cacheName = prefix + 'v15';
 const assets = ['./index.html', './style.css', './app.js', './booklet.js',
   './manifest.webmanifest', './icon-192.png', './icon-512.png', './photo-credits.js',
   './explore-photos/an-bang.webp', './explore-photos/ao-dai.webp', './explore-photos/bich-dong.webp',
